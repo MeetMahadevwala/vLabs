@@ -1,0 +1,176 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #020617, #000000 70%);
+    color: #e5e7eb;
+    min-height: 100vh;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+/* ===== HEADER ===== */
+header {
+    padding: 40px 0;
+    border-bottom: 1px solid #0f172a;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+.warning {
+    margin-top: 10px;
+    color: #f87171;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+    background: #020617;
+    border-bottom: 1px solid #0f172a;
+}
+
+nav .container {
+    display: flex;
+    gap: 24px;
+    padding: 16px 24px;
+}
+
+nav a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: #38bdf8;
+    transition: width 0.25s ease;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== HERO ===== */
+.hero {
+    padding: 60px 0 40px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 14px;
+    color: #e5e7eb;
+}
+
+.hero .lead {
+    color: #94a3b8;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* ===== VULNERABILITY GRID ===== */
+.vulnerabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin: 40px 0 60px;
+}
+
+/* ===== CARD ===== */
+.vulnerability-card {
+    background: linear-gradient(145deg, #020617, #000000);
+    border: 1px solid #0f172a;
+    border-radius: 16px;
+    padding: 28px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.25s ease;
+}
+
+.vulnerability-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(56, 189, 248, 0.15), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.vulnerability-card:hover::before {
+    opacity: 1;
+}
+
+.vulnerability-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.vulnerability-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #e5e7eb;
+}
+
+.vulnerability-card p {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 22px;
+    border-radius: 10px;
+    border: 1px solid #38bdf8;
+    background: transparent;
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: #020617;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    border-top: 1px solid #0f172a;
+    padding: 24px 0;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: #64748b;
+}
